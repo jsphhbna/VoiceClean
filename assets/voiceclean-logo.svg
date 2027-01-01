@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VoiceClean Logo">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0E2E2B" stroke="#14E3C2" stroke-opacity="0.55" stroke-width="2.5" />
+  <path d="M19 25V39" stroke="#14E3C2" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M32 15V49" stroke="#14E3C2" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M45 22V42" stroke="#14E3C2" stroke-width="5.5" stroke-linecap="round" />
+</svg>

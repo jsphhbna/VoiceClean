@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/voiceclean-logo.svg" alt="VoiceClean Logo" width="56" height="56" />
+
 <h1>VoiceClean</h1>
 
 <p><strong>Free, 100% local, open-source system-wide AI noise cancellation &amp; voice clarity for Windows (x64).</strong><br />
@@ -7,27 +9,12 @@ Works across Discord, Google Meet, Zoom, Microsoft Teams, WhatsApp, Telegram, Me
 
 <br />
 
-<a href="https://github.com/jsphhbna/VoiceClean/releases/latest">
-  <img src="assets/download-button.svg" alt="Download VoiceClean" width="316" height="72" />
-</a>
+<a href="https://github.com/jsphhbna/VoiceClean/releases/latest"><img src="assets/download-button.svg" alt="Download VoiceClean" width="316" height="72" /></a>
 
 <br /><br />
 
 <p>
-  <a href="https://github.com/jsphhbna/VoiceClean/releases">
-    <img src="https://img.shields.io/github/downloads/jsphhbna/VoiceClean/total?style=for-the-badge&label=DOWNLOADS&labelColor=0d1117&color=ff6b1a" alt="Downloads" />
-  </a>
-  <a href="https://github.com/jsphhbna/VoiceClean/stargazers">
-    <img src="https://img.shields.io/github/stars/jsphhbna/VoiceClean?style=for-the-badge&label=STARS&labelColor=0d1117&color=ff6b1a&logo=github&logoColor=white" alt="GitHub Stars" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/REPOSITORY%20LICENSE-MIT-b8410e?style=for-the-badge&labelColor=0d1117&logo=open-source-initiative&logoColor=2ea043" alt="MIT License" />
-  </a>
-  <img src="https://img.shields.io/badge/STATUS-MAINTAINED-2ea043?style=for-the-badge&labelColor=0d1117" alt="Status: Maintained" />
-</p>
-
-<p>
-  <sub>Built with <strong>C# · .NET 10 · WPF · NAudio 3.4 · sherpa-onnx</strong> &nbsp;•&nbsp; Self-contained Windows x64 installer (Inno Setup 7)</sub>
+  <a href="https://github.com/jsphhbna/VoiceClean/releases"><img src="https://img.shields.io/github/downloads/jsphhbna/VoiceClean/total?style=for-the-badge&label=DOWNLOADS&labelColor=0d0f13&color=14e3c2" alt="Downloads" /></a>&nbsp;<a href="https://github.com/jsphhbna/VoiceClean/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-14e3c2?style=for-the-badge&labelColor=0d0f13" alt="Release v1.0.0" /></a>&nbsp;<img src="https://img.shields.io/badge/LANGUAGE-C%23%20%7C%20.NET%2010%20%C2%B7%20WPF-0f9d87?style=for-the-badge&labelColor=0d0f13" alt="C# .NET 10 WPF" />&nbsp;<a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-1c222d?style=for-the-badge&labelColor=0d0f13" alt="MIT License" /></a>&nbsp;<img src="https://img.shields.io/badge/STATUS-MAINTAINED-2ea043?style=for-the-badge&labelColor=0d0f13" alt="Status: Maintained" />
 </p>
 
 </div>

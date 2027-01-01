@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>VoiceClean.BluetoothProbe</RootNamespace>
+    <AssemblyName>VoiceClean.BluetoothProbe</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\VoiceClean.Core\VoiceClean.Core.csproj" />
+    <ProjectReference Include="..\..\src\VoiceClean.Audio\VoiceClean.Audio.csproj" />
+  </ItemGroup>
+
+</Project>

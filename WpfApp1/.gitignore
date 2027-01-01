@@ -1,0 +1,25 @@
+# Build outputs
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+TestResults/
+*.log
+
+# Local AI model weights (download per models/README.md)
+models/*.onnx
+models/*.tflite
+models/*.bin
+
+# Runtime state & logs (stored in %LocalAppData%, ignored if ever copied locally)
+recovery_state.json
+settings.json
+logs/
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store

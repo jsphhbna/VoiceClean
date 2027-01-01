@@ -1,0 +1,36 @@
+# Build & IDE outputs
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+TestResults/
+*.log
+
+# Release bundles, installers, and backups (upload Setup .exe to GitHub Releases)
+dist/
+backups/
+*.zip
+installer/prereqs/*.exe
+
+# Local AI model weights (download per WpfApp1/models/README.md)
+WpfApp1/models/*.onnx
+WpfApp1/models/*.tflite
+WpfApp1/models/*.bin
+
+# Runtime state, logs & secrets
+settings.json
+recovery_state.json
+logs/
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store

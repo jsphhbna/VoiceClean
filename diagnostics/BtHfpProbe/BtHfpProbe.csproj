@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="NAudio.Core">
+      <HintPath>..\..\WpfApp1\src\VoiceClean.App\bin\Release\net10.0-windows\win-x64\NAudio.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.Wasapi">
+      <HintPath>..\..\WpfApp1\src\VoiceClean.App\bin\Release\net10.0-windows\win-x64\NAudio.Wasapi.dll</HintPath>
+    </Reference>
+    <Reference Include="VoiceClean.Core">
+      <HintPath>..\..\WpfApp1\src\VoiceClean.App\bin\Release\net10.0-windows\win-x64\VoiceClean.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="VoiceClean.Audio">
+      <HintPath>..\..\WpfApp1\src\VoiceClean.App\bin\Release\net10.0-windows\win-x64\VoiceClean.Audio.dll</HintPath>
+    </Reference>
+    <Reference Include="sherpa-onnx">
+      <HintPath>..\..\WpfApp1\src\VoiceClean.App\bin\Release\net10.0-windows\win-x64\sherpa-onnx.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\WpfApp1\src\VoiceClean.App\bin\Release\net10.0-windows\win-x64\onnxruntime.dll" Link="onnxruntime.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\WpfApp1\src\VoiceClean.App\bin\Release\net10.0-windows\win-x64\sherpa-onnx-c-api.dll" Link="sherpa-onnx-c-api.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

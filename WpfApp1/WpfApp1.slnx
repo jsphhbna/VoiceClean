@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VoiceClean.Core/VoiceClean.Core.csproj" />
+    <Project Path="src/VoiceClean.Audio/VoiceClean.Audio.csproj" />
+    <Project Path="src/VoiceClean.App/VoiceClean.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VoiceClean.Tests/VoiceClean.Tests.csproj" />
+    <Project Path="tests/VoiceClean.LoopbackProbe/VoiceClean.LoopbackProbe.csproj" />
+    <Project Path="tests/VoiceClean.AiBenchmark/VoiceClean.AiBenchmark.csproj" />
+    <Project Path="tests/VoiceClean.RoutingSmokeTest/VoiceClean.RoutingSmokeTest.csproj" />
+    <Project Path="tests/VoiceClean.BluetoothProbe/VoiceClean.BluetoothProbe.csproj" />
+  </Folder>
+</Solution>

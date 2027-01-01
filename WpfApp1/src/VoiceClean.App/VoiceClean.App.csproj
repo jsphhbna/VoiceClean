@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>VoiceClean.App</RootNamespace>
+    <AssemblyName>VoiceClean.App</AssemblyName>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationIcon>Assets\VoiceClean.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Product>VoiceClean</Product>
+    <AssemblyTitle>VoiceClean</AssemblyTitle>
+  </PropertyGroup>
+
+  <!-- Keep WinForms / System.Drawing isolated to TrayIconService.cs so WPF namespaces stay unambiguous -->
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VoiceClean.Core\VoiceClean.Core.csproj" />
+    <ProjectReference Include="..\VoiceClean.Audio\VoiceClean.Audio.csproj" />
+  </ItemGroup>
+
+  <!-- Embed multi-resolution app logo inside assembly (no loose .ico required at runtime) -->
+  <ItemGroup>
+    <Resource Include="Assets\VoiceClean.ico" />
+  </ItemGroup>
+
+  <!-- Ensure local ONNX models live beside the executable for HKCU Run / System32 working directory safety -->
+  <ItemGroup>
+    <Content Include="..\..\models\*.onnx" Link="models\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -1,15 +1,15 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="assets/voiceclean-logo.svg" alt="VoiceClean Logo" width="56" height="56" />
 
 <h1>VoiceClean</h1>
 
 <p><strong>Free, 100% local, open-source system-wide AI noise cancellation &amp; voice clarity for Windows (x64).</strong><br />
-Works across Discord, Google Meet, Zoom, Microsoft Teams, WhatsApp, Telegram, Messenger, and browser WebRTC calls — zero cloud, zero account, zero telemetry.</p>
+Works across Discord, Google Meet, Zoom, Microsoft Teams, WhatsApp, Telegram, Messenger, and browser WebRTC calls â€” zero cloud, zero account, zero telemetry.</p>
 
 <br />
 
-<a href="https://github.com/jsphhbna/VoiceClean/releases/latest"><img src="assets/download-button.svg" alt="Download VoiceClean" width="316" height="72" /></a>
+<a href="https://github.com/jsphhbna/VoiceClean/releases/latest"><img src="assets/download-voiceclean.svg" alt="Download VoiceClean" width="316" height="72" /></a>
 
 <br /><br />
 
@@ -23,14 +23,14 @@ Works across Discord, Google Meet, Zoom, Microsoft Teams, WhatsApp, Telegram, Me
 
 ## Why VoiceClean?
 
-- **Dual-Side Local AI Cleanup:** Cleans background noise on **both** **Your Microphone** (outbound) and **Speakers & Calls** (inbound) simultaneously on CPU — no GPU required.
+- **Dual-Side Local AI Cleanup:** Cleans background noise on **both** **Your Microphone** (outbound) and **Speakers & Calls** (inbound) simultaneously on CPU â€” no GPU required.
 - **True Stereo `Speaker Boost`:** Turning Speaker Noise Removal off keeps **full independent L/R stereo imaging** (`48 kHz`) for music, videos, and game footsteps while freeing the AI model from RAM. `Call Clean` switches to a single mono AI pass for lower CPU usage during calls.
-- **5-Band Stereo Graphic EQ:** Independent L/R biquad bands (`60 Hz`, `230 Hz`, `910 Hz`, `3.6 kHz`, `14 kHz`, `±12 dB`) with presets (**Flat** zero-CPU bypass, **Music**, **Gaming / Footsteps**, **Bass Boost**, **Voice / Podcast**, **Movies**, **Custom**), placed safely before the `-1.0 dBFS` look-ahead limiter.
-- **Built-In 5s `Test Mic`:** Zero-feedback in-memory Record & Replay tester (`<= 1.92 MB`, no disk writes) with live **Cleaned ↔ Raw** comparison and level warnings — wakes cleanly from warm Standby and returns without unloading the AI model.
+- **5-Band Stereo Graphic EQ:** Independent L/R biquad bands (`60 Hz`, `230 Hz`, `910 Hz`, `3.6 kHz`, `14 kHz`, `Â±12 dB`) with presets (**Flat** zero-CPU bypass, **Music**, **Gaming / Footsteps**, **Bass Boost**, **Voice / Podcast**, **Movies**, **Custom**), placed safely before the `-1.0 dBFS` look-ahead limiter.
+- **Built-In 5s `Test Mic`:** Zero-feedback in-memory Record & Replay tester (`<= 1.92 MB`, no disk writes) with live **Cleaned â†” Raw** comparison and level warnings â€” wakes cleanly from warm Standby and returns without unloading the AI model.
 - **`Hold RAW` A/B Bypass:** Hold down on either card to hear unprocessed dry audio with a click-free raised-cosine crossfade (`ModeTransitionFader`).
-- **Global Keyboard Hotkeys:** Optional Win32 `RegisterHotKey` shortcuts (all **Unbound** by default — zero `WH_KEYBOARD_LL` hooks, zero focus stealing) for Speaker Boost ↔ Call Clean, Mic Noise Removal, All Bypass, and Power.
+- **Global Keyboard Hotkeys:** Optional Win32 `RegisterHotKey` shortcuts (all **Unbound** by default â€” zero `WH_KEYBOARD_LL` hooks, zero focus stealing) for Speaker Boost â†” Call Clean, Mic Noise Removal, All Bypass, and Power.
 - **Smart Auto-Profile Switching:** Opt-in toggle that switches `Speakers & Calls` to **Call Clean** `1.5 s` after a call app opens `CABLE Output`, returns to **Speaker Boost** `3.0 s` after the call ends, and pauses on mid-call manual overrides.
-- **Built for Laptops & Bluetooth:** Warm `Calls Only` Standby (`< 1%` idle CPU, `0 ms` reload wake), non-destructive CPU-overload auto-downgrade (`Ultra 48k → Balanced 48k → Light 16k`), Bluetooth `ContainerId` pairing + `AUDCLNT_E_DEVICE_INVALIDATED` recovery, sleep/resume handling, atomic crash-safe `recovery_state.json` OS-default restore, and zero-allocation real-time WASAPI callbacks.
+- **Built for Laptops & Bluetooth:** Warm `Calls Only` Standby (`< 1%` idle CPU, `0 ms` reload wake), non-destructive CPU-overload auto-downgrade (`Ultra 48k â†’ Balanced 48k â†’ Light 16k`), Bluetooth `ContainerId` pairing + `AUDCLNT_E_DEVICE_INVALIDATED` recovery, sleep/resume handling, atomic crash-safe `recovery_state.json` OS-default restore, and zero-allocation real-time WASAPI callbacks.
 - **100% Private & Offline:** Zero outbound network calls, zero accounts, zero telemetry.
 
 ---
@@ -41,16 +41,16 @@ Works across Discord, Google Meet, Zoom, Microsoft Teams, WhatsApp, Telegram, Me
 | :--- | :--- |
 | **OS** | Windows 10 or Windows 11 (`x64`) |
 | **.NET Runtime** | **Already bundled** inside `VoiceClean-Setup-v1.0.0-win-x64.exe` (no separate `.NET` or VC++ Redistributable download required) |
-| **VB-CABLE** *(free, separate)* | Required for outbound virtual mic — [vb-audio.com/Cable](https://vb-audio.com/Cable/) *(not bundled due to VB-Audio licensing)* |
-| **Hi-Fi Cable** *(free, separate)* | Required for inbound virtual speaker — [vb-audio.com/Cable](https://vb-audio.com/Cable/) |
+| **VB-CABLE** *(free, separate)* | Required for outbound virtual mic â€” [vb-audio.com/Cable](https://vb-audio.com/Cable/) *(not bundled due to VB-Audio licensing)* |
+| **Hi-Fi Cable** *(free, separate)* | Required for inbound virtual speaker â€” [vb-audio.com/Cable](https://vb-audio.com/Cable/) |
 
 ### Quick Start
 1. Install **VB-CABLE** and **Hi-Fi Cable** as Administrator, then **reboot Windows**.
 2. Open Windows Sound Control Panel (`mmsys.cpl`) and lock **both** sides of **Hi-Fi Cable** (`Hi-Fi Cable Input` playback & `Hi-Fi Cable Output` recording) to **`48,000 Hz`** with matching bit depth (e.g., `24-bit, 48000 Hz`).
-3. Run **`VoiceClean-Setup-v1.0.0-win-x64.exe`** from [Releases](https://github.com/jsphhbna/VoiceClean/releases/latest) *(unsigned personal build: SmartScreen may ask once — click **More info → Run anyway**)*.
-4. Open **Settings (⚙)**, select your physical Microphone and Speakers/Headset, and click the **Power** button.
+3. Run **`VoiceClean-Setup-v1.0.0-win-x64.exe`** from [Releases](https://github.com/jsphhbna/VoiceClean/releases/latest) *(unsigned personal build: SmartScreen may ask once â€” click **More info â†’ Run anyway**)*.
+4. Open **Settings (âš™)**, select your physical Microphone and Speakers/Headset, and click the **Power** button.
 
-> **Recommended call tweaks:** Leave calling apps on **Default** mic/speaker with their built-in noise suppression turned **OFF** (avoids double-processing), set Windows Sound → Communications to **Do nothing**, and disable `edge://flags/#enable-webrtc-allow-input-volume-adjustment` in Edge/Chrome.
+> **Recommended call tweaks:** Leave calling apps on **Default** mic/speaker with their built-in noise suppression turned **OFF** (avoids double-processing), set Windows Sound â†’ Communications to **Do nothing**, and disable `edge://flags/#enable-webrtc-allow-input-volume-adjustment` in Edge/Chrome.
 
 ---
 
@@ -91,23 +91,23 @@ Pass `-Version 1.0.1` to `build-installer.ps1` to cut a new versioned setup exec
 
 ```text
 VoiceClean/
-├── assets/                   # README visual assets (download-button.svg)
-├── installer/
-│   ├── VoiceClean.iss        # Inno Setup 7 dark-wizard installer script
-│   └── build-installer.ps1   # One-command self-contained build & verification pipeline
-├── WpfApp1/
-│   ├── Directory.Build.props # Deterministic builds, PathMap scrubbing & Release DebugType=none
-│   ├── WpfApp1.slnx          # .NET 10 solution
-│   ├── models/README.md      # Official ONNX model sources & SHA-256 checksums
-│   ├── src/
-│   │   ├── VoiceClean.Core/  # Pure DSP (EQ, AGC, limiter, resampler, crossfader), routing & state
-│   │   ├── VoiceClean.Audio/ # WASAPI pipelines, sherpa-onnx engine, BT HFP lifecycle & monitors
-│   │   └── VoiceClean.App/   # Obsidian WPF deck, tray icon, popovers & Win32 global hotkeys
-│   └── tests/                # 108 xUnit tests + audio/routing/BT diagnostic probes
-├── diagnostics/              # Technical deep-audit report & diagnostic probes
-├── BUILD_PLAN.md             # Architecture & milestone plan
-├── PROJECT_STATE.md          # Verification ledger & engineering history
-└── LICENSE                   # MIT License
+â”œâ”€â”€ assets/                   # README visual assets (download-button.svg)
+â”œâ”€â”€ installer/
+â”‚   â”œâ”€â”€ VoiceClean.iss        # Inno Setup 7 dark-wizard installer script
+â”‚   â””â”€â”€ build-installer.ps1   # One-command self-contained build & verification pipeline
+â”œâ”€â”€ WpfApp1/
+â”‚   â”œâ”€â”€ Directory.Build.props # Deterministic builds, PathMap scrubbing & Release DebugType=none
+â”‚   â”œâ”€â”€ WpfApp1.slnx          # .NET 10 solution
+â”‚   â”œâ”€â”€ models/README.md      # Official ONNX model sources & SHA-256 checksums
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ VoiceClean.Core/  # Pure DSP (EQ, AGC, limiter, resampler, crossfader), routing & state
+â”‚   â”‚   â”œâ”€â”€ VoiceClean.Audio/ # WASAPI pipelines, sherpa-onnx engine, BT HFP lifecycle & monitors
+â”‚   â”‚   â””â”€â”€ VoiceClean.App/   # Obsidian WPF deck, tray icon, popovers & Win32 global hotkeys
+â”‚   â””â”€â”€ tests/                # 108 xUnit tests + audio/routing/BT diagnostic probes
+â”œâ”€â”€ diagnostics/              # Technical deep-audit report & diagnostic probes
+â”œâ”€â”€ BUILD_PLAN.md             # Architecture & milestone plan
+â”œâ”€â”€ PROJECT_STATE.md          # Verification ledger & engineering history
+â””â”€â”€ LICENSE                   # MIT License
 ```
 
 ---
